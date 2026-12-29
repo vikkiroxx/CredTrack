@@ -116,7 +116,7 @@ function AppContent() {
                 <button
                   onClick={navigateToHistory}
                   className="p-2 text-muted-foreground hover:text-primary transition-colors"
-                  title="History"
+                  title="Search expenses"
                 >
                   <Search className="w-5 h-5" />
                 </button>
